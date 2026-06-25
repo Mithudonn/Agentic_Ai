@@ -1,0 +1,8 @@
+The attention mechanism is a technique used in neural networks, particularly in natural language processing (NLP), that allows the model to focus on specific parts of the input sequence when producing the output sequence. It was introduced to address the limitations of traditional Encoder-Decoder architectures, which struggled to compress long sentences into a single fixed-length vector.
+
+By using attention, the encoder generates a sequence of vectors, and the decoder can dynamically select which vectors to focus on at each step of the generation process. This is done by computing attention weights, which represent the relevance of each input token to the current output token.
+
+Self-attention, a key component of the Transformer architecture, computes attention weights by relating different positions of a single sequence to compute a representation of the sequence. It uses Query (Q), Key (K), and Value (V) matrices to calculate the attention scores:
+Attention(Q, K, V) = softmax(Q K^T / sqrt(d_k)) V
+
+This mechanism has revolutionized NLP and forms the basis of modern LLMs like GPT, Claude, Gemma, and LLaMA.

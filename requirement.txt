@@ -1,0 +1,12 @@
+langchain
+langchain_community
+langchain-openai
+langchain-groq
+python-dotenv
+langchain-google-genai
+langsmith
+langgraph
+langchain_tavily
+langchain-mcp-adapters
+mcp
+pageindex
